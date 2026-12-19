@@ -1,0 +1,527 @@
+/* =========================================
+   SMART INTERVIEW TRAINER
+   REGISTER PAGE
+   DARK BLUE SPLIT DESIGN
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    color: #ffffff;
+    background: linear-gradient( rgba(3, 25, 70, 0.35), rgba(3, 25, 70, 0.35) ), url("../images/register.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   TOP NAVIGATION
+========================================= */
+
+.top-nav {
+    position: fixed;
+    top: 25px;
+    right: 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    z-index: 9999;
+}
+
+    .top-nav a {
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+        .top-nav a:hover {
+            color: #35c8ff;
+        }
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.split-auth-page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 65px 5% 30px;
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================================
+   LEFT SIDE
+   REGISTRATION FORM
+========================================= */
+
+.split-left {
+    display: none;
+}
+
+/* =========================================
+   RIGHT SIDE
+========================================= */
+
+.split-right {
+    width: 55%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+/* =========================================
+   REGISTER CARD
+========================================= */
+
+.auth-card {
+    width: 100%;
+    max-width: 720px;
+    padding: 28px 40px 22px;
+    border-radius: 25px;
+    /* GLASSY BLUE FINISH */
+    background: rgba(50, 150, 220, 0.30);
+    border: 2px solid rgba(80, 220, 255, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 0 15px rgba(50, 210, 255, 0.55), 0 0 35px rgba(50, 210, 255, 0.35), inset 0 0 20px rgba(120, 230, 255, 0.12);
+    position: relative;
+}
+
+    /* =========================================
+   TOP GLOW
+========================================= */
+
+    .auth-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 12%;
+        width: 76%;
+        height: 2px;
+        border-radius: 10px;
+        background: #36c9ff;
+        box-shadow: 0 0 12px #36c9ff;
+    }
+
+    /* =========================================
+   REGISTER ICON
+========================================= */
+
+    .auth-card::after {
+        content: "👤";
+        position: absolute;
+        top: -30px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #e9f8ff;
+        color: #0877ed;
+        box-shadow: 0 0 20px rgba(50, 190, 255, 0.55);
+        font-size: 27px;
+    }
+
+/* =========================================
+   TITLE
+========================================= */
+
+.auth-title {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 14px;
+    margin-bottom: 5px;
+}
+
+    .auth-title::first-letter {
+        color: #ffffff;
+    }
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.auth-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #c9eaff;
+    margin-bottom: 15px;
+}
+
+    .auth-subtitle::after {
+        content: "";
+        display: block;
+        width: 48px;
+        height: 3px;
+        background: #27c8ff;
+        border-radius: 10px;
+        margin: 7px auto 0;
+        box-shadow: 0 0 10px #27c8ff;
+    }
+
+/* =========================================
+   FORM ROW
+========================================= */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+    margin-bottom: 8px;
+}
+
+    .form-group > label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        color: #ffffff;
+        margin-bottom: 5px;
+    }
+
+    /* =========================================
+   INPUT / SELECT / TEXTAREA
+========================================= */
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        width: 100%;
+        border: 1px solid rgba(120, 205, 255, 0.45);
+        outline: none;
+        border-radius: 9px;
+        background: rgba(255, 255, 255, 0.12);
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 14px;
+        transition: 0.25s ease;
+    }
+
+    .form-group input {
+        height: 40px;
+        padding: 0 13px;
+    }
+
+    .form-group textarea {
+        min-height: 50px;
+        padding: 8px 13px;
+        resize: vertical;
+    }
+
+    .form-group select {
+        height: 40px;
+        padding: 0 13px;
+        cursor: pointer;
+    }
+
+    /* =========================================
+   PLACEHOLDER
+========================================= */
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+        color: #b8d4ec;
+    }
+
+    /* =========================================
+   FOCUS
+========================================= */
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+        border-color: #35caff;
+        background: rgba(255, 255, 255, 0.18);
+        box-shadow: 0 0 0 3px rgba(40, 190, 255, 0.12), 0 0 12px rgba(40, 190, 255, 0.18);
+    }
+
+    /* =========================================
+   SELECT OPTIONS
+========================================= */
+
+    .form-group select option {
+        color: #17385f;
+        background: #ffffff;
+    }
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+/* =========================================
+   SKILL ITEM
+========================================= */
+
+.checkbox-item {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 7px;
+    min-height: 32px;
+    padding: 5px 9px;
+    margin: 0 !important;
+    border: 1px solid rgba(120, 205, 255, 0.35);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.10);
+    color: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+    .checkbox-item:hover {
+        border-color: #35caff;
+        background: rgba(40, 190, 255, 0.15);
+        box-shadow: 0 0 8px rgba(40, 190, 255, 0.15);
+    }
+
+    /* =========================================
+   CHECKBOX
+========================================= */
+
+    .checkbox-item input[type="checkbox"] {
+        appearance: none;
+        width: 15px !important;
+        height: 15px !important;
+        min-width: 15px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: 1.5px solid #9edcff;
+        border-radius: 4px;
+        background: transparent;
+        cursor: pointer;
+        position: relative;
+    }
+
+        /* =========================================
+   CHECKED
+========================================= */
+
+        .checkbox-item input[type="checkbox"]:checked {
+            background: #159eea;
+            border-color: #35caff;
+            box-shadow: 0 0 8px rgba(40, 190, 255, 0.45);
+        }
+
+            .checkbox-item input[type="checkbox"]:checked::after {
+                content: "✓";
+                position: absolute;
+                left: 2px;
+                top: -2px;
+                color: white;
+                font-size: 12px;
+                font-weight: bold;
+            }
+
+    /* =========================================
+   SELECTED SKILL
+========================================= */
+
+    .checkbox-item:has(input:checked) {
+        border-color: #35caff;
+        background: rgba(40, 190, 255, 0.14);
+    }
+
+/* =========================================
+   ERROR
+========================================= */
+
+.form-error {
+    min-height: 5px;
+    color: #ff8b8b;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+/* =========================================
+   REGISTER BUTTON
+========================================= */
+
+.btn-half {
+    display: block;
+    width: 100%;
+    height: 43px;
+    margin: 3px auto 0;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient( 135deg, #0877ed, #19c8ff );
+    color: white;
+    font-size: 16px;
+    font-weight: 650;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 140, 255, 0.28);
+    transition: 0.25s ease;
+}
+
+    .btn-half:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 28px rgba(0, 180, 255, 0.40);
+    }
+
+/* =========================================
+   LOGIN LINK
+========================================= */
+
+.auth-switch {
+    text-align: center;
+    margin-top: 9px;
+    font-size: 13px;
+    color: #c8def1;
+}
+
+    .auth-switch a {
+        color: #35caff;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+        .auth-switch a:hover {
+            text-decoration: underline;
+        }
+
+/* =========================================
+   BACK TO HOME
+========================================= */
+
+.black-link {
+    display: block;
+    text-align: center;
+    margin-top: 6px;
+    color: #35caff;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+    .black-link:hover {
+        color: #ffffff;
+    }
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .split-auth-page {
+        padding: 70px 25px 30px;
+    }
+
+    .split-right {
+        width: 65%;
+    }
+
+    .auth-card {
+        max-width: 650px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .top-nav {
+        top: 18px;
+        right: 20px;
+        gap: 18px;
+    }
+
+        .top-nav a {
+            font-size: 14px;
+        }
+
+    .split-auth-page {
+        justify-content: center;
+        padding: 65px 15px 25px;
+    }
+
+    .split-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .auth-card {
+        max-width: 600px;
+        padding: 27px 25px 22px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .checkbox-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .auth-title {
+        font-size: 27px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 450px) {
+
+    .split-auth-page {
+        padding: 65px 10px 20px;
+    }
+
+    .auth-card {
+        padding: 25px 18px 20px;
+        border-radius: 20px;
+    }
+
+        .auth-card::after {
+            width: 55px;
+            height: 55px;
+            top: -28px;
+            font-size: 25px;
+        }
+
+    .auth-title {
+        font-size: 24px;
+    }
+
+    .checkbox-grid {
+        grid-template-columns: 1fr;
+    }
+}

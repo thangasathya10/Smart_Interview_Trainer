@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Background */
+.reset-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient( 135deg, #e8f1ff, #f8fbff, #dbeafe );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Reset Box */
+.reset-box {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+    /* Heading */
+    .reset-box h1 {
+        text-align: center;
+        color: #1769e0;
+        margin-bottom: 12px;
+    }
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: 600;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 13px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 15px;
+        outline: none;
+    }
+
+        .form-group input:focus {
+            border-color: #1769e0;
+        }
+
+/* Button */
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #1769e0;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    button:hover {
+        background: #0d56c7;
+    }
+
+/* Message */
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Back to Login */
+.back-login {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #1769e0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+    .back-login:hover {
+        text-decoration: underline;
+    }
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .reset-box {
+        padding: 30px 20px;
+    }
+
+        .reset-box h1 {
+            font-size: 25px;
+        }
+}

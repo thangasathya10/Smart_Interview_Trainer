@@ -1,0 +1,485 @@
+/* =========================================================
+   APTITUDE ANSWER REVIEW
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(71, 133, 255, 0.14),
+            transparent 35%
+        ),
+
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(103, 192, 255, 0.13),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #f8fbff,
+            #eef6ff
+        );
+
+    color: #18324d;
+}
+
+
+.review-page {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 35px 7% 60px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.review-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 30px;
+
+    margin-bottom: 28px;
+}
+
+
+.review-label {
+    color: #4285f4;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+
+.review-header h1 {
+    font-size: 36px;
+
+    color: #173b63;
+
+    margin-bottom: 7px;
+}
+
+
+.review-header p {
+    color: #6b7f94;
+
+    font-size: 15px;
+}
+
+
+.back-button {
+    border: none;
+
+    background: white;
+
+    color: #3276d9;
+
+    padding: 13px 20px;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 7px 20px rgba(53, 98, 150, 0.10);
+}
+
+
+.back-button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   SUMMARY
+========================================================= */
+
+.review-summary {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+
+.summary-item {
+    background: rgba(255,255,255,0.88);
+
+    border: 1px solid #e0eaf5;
+
+    border-radius: 16px;
+
+    padding: 18px 22px;
+
+    box-shadow:
+        0 8px 25px rgba(44, 87, 133, 0.08);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+.summary-item span {
+    color: #6b7f94;
+
+    font-size: 14px;
+}
+
+
+.summary-item strong {
+    font-size: 27px;
+
+    color: #286ed1;
+}
+
+
+/* =========================================================
+   CATEGORY TABS
+========================================================= */
+
+.category-tabs {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+
+.category-tab {
+    border: 1px solid #d9e6f3;
+
+    background: white;
+
+    color: #54708c;
+
+    border-radius: 10px;
+
+    padding: 11px 17px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.category-tab.active {
+    background: #2f7de1;
+
+    color: white;
+
+    border-color: #2f7de1;
+}
+
+
+/* =========================================================
+   QUESTION CARD
+========================================================= */
+
+.review-container {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+.question-card {
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    border: 1px solid #dfe9f4;
+
+    box-shadow:
+        0 10px 30px rgba(39, 81, 126, 0.08);
+}
+
+
+.question-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+}
+
+
+.question-number {
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    color: #5081b4;
+}
+
+
+.category-name {
+    font-size: 12px;
+
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    background: #edf5ff;
+
+    color: #3574bd;
+
+    font-weight: 600;
+}
+
+
+.question-text {
+    font-size: 18px;
+
+    line-height: 1.55;
+
+    color: #1d3854;
+
+    margin-bottom: 20px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   OPTIONS
+========================================================= */
+
+.options {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+.review-option {
+    border: 2px solid #e1e9f2;
+
+    border-radius: 12px;
+
+    padding: 14px 16px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #fafcff;
+}
+
+
+.option-letter {
+    width: 32px;
+
+    height: 32px;
+
+    border-radius: 9px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #edf2f8;
+
+    color: #60788f;
+
+    font-weight: 700;
+
+    flex-shrink: 0;
+}
+
+
+.option-text {
+    font-size: 15px;
+
+    color: #445c73;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   CORRECT
+========================================================= */
+
+.review-option.correct {
+    background: #e9f9ef;
+
+    border-color: #48b978;
+}
+
+
+.review-option.correct .option-letter {
+    background: #39aa69;
+
+    color: white;
+}
+
+
+.review-option.correct .option-text {
+    color: #207344;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   WRONG SELECTED
+========================================================= */
+
+.review-option.wrong {
+    background: #fff0f0;
+
+    border-color: #ef6b6b;
+}
+
+
+.review-option.wrong .option-letter {
+    background: #e55353;
+
+    color: white;
+}
+
+
+.review-option.wrong .option-text {
+    color: #b83232;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   RESULT MESSAGE
+========================================================= */
+
+.answer-result {
+    margin-top: 18px;
+
+    padding: 13px 16px;
+
+    border-radius: 11px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.answer-result.correct-result {
+    background: #eefaf2;
+
+    color: #24804a;
+}
+
+
+.answer-result.wrong-result {
+    background: #fff2f2;
+
+    color: #bc3f3f;
+}
+
+
+.answer-result.unanswered-result {
+    background: #fff9e9;
+
+    color: #9b7317;
+}
+
+
+/* =========================================================
+   LOADING / EMPTY
+========================================================= */
+
+.loading,
+.empty-message {
+    text-align: center;
+
+    padding: 50px;
+
+    color: #71869a;
+
+    background: white;
+
+    border-radius: 18px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .review-page {
+        padding: 25px 18px 50px;
+    }
+
+
+    .review-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .review-summary {
+        grid-template-columns: 1fr;
+    }
+
+
+    .review-header h1 {
+        font-size: 28px;
+    }
+
+}

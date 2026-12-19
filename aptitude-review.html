@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Aptitude Answer Review</title>
+
+    <link rel="stylesheet"
+          href="css/aptitude-review.css">
+
+</head>
+
+
+<body>
+
+<div class="review-page">
+
+
+    <!-- HEADER -->
+
+    <header class="review-header">
+
+        <div>
+
+            <div class="review-label">
+                APTITUDE REVIEW
+            </div>
+
+            <h1>
+                Your Answer Review
+            </h1>
+
+            <p>
+                Review your answers and compare them
+                with the correct answers.
+            </p>
+
+        </div>
+
+
+        <button
+            class="back-button"
+            onclick="goPerformance()">
+
+            ← Back to Performance
+
+        </button>
+
+    </header>
+
+
+
+    <!-- SUMMARY -->
+
+    <section class="review-summary">
+
+        <div class="summary-item">
+
+            <span>
+                Correct
+            </span>
+
+            <strong
+                id="correctCount">
+
+                0
+
+            </strong>
+
+        </div>
+
+
+        <div class="summary-item">
+
+            <span>
+                Wrong
+            </span>
+
+            <strong
+                id="wrongCount">
+
+                0
+
+            </strong>
+
+        </div>
+
+
+        <div class="summary-item">
+
+            <span>
+                Total
+            </span>
+
+            <strong
+                id="totalCount">
+
+                0
+
+            </strong>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CATEGORY TABS -->
+
+    <div class="category-tabs">
+
+        <button
+            class="category-tab active"
+            data-category="all">
+
+            All
+
+        </button>
+
+
+        <button
+            class="category-tab"
+            data-category="quantitative">
+
+            Quantitative
+
+        </button>
+
+
+        <button
+            class="category-tab"
+            data-category="logical">
+
+            Logical Reasoning
+
+        </button>
+
+
+        <button
+            class="category-tab"
+            data-category="verbal">
+
+            Verbal Ability
+
+        </button>
+
+    </div>
+
+
+
+    <!-- QUESTIONS -->
+
+    <main
+        id="reviewContainer"
+        class="review-container">
+
+        <div class="loading">
+            Loading answers...
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="js/aptitude-review.js"></script>
+
+</body>
+
+</html>

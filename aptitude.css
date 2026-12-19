@@ -1,0 +1,931 @@
+/* ==========================================================
+   Smart Interview Trainer
+   Aptitude Assessment CSS
+   ========================================================== */
+
+
+/* ---------- RESET ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ---------- BODY ---------- */
+
+body {
+    min-height: 100vh;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #dceaff,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #eef5ff,
+            #dcecff
+        );
+
+    color: #17385f;
+
+    overflow-x: hidden;
+}
+
+
+/* ==========================================================
+   MAIN PAGE
+   ========================================================== */
+
+.test-page {
+    min-height: 100vh;
+
+    padding:
+        90px
+        6%
+        40px;
+}
+
+
+/* ==========================================================
+   HEADER
+   ========================================================== */
+
+.test-header {
+
+    width: 100%;
+
+    max-width: 1150px;
+
+    margin: 0 auto 25px;
+
+    padding: 22px 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background:
+        rgba(255, 255, 255, 0.78);
+
+    border:
+        1px solid
+        rgba(82, 143, 207, 0.25);
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(38, 92, 150, 0.12);
+
+    backdrop-filter: blur(15px);
+
+    -webkit-backdrop-filter: blur(15px);
+}
+
+
+.test-header h2 {
+
+    color: #173f6b;
+
+    font-size: 25px;
+
+    font-weight: 700;
+}
+
+
+.test-meta {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+#questionCounter {
+
+    color: #4d6680;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* ==========================================================
+   TIMER
+   ========================================================== */
+
+#timer {
+
+    padding: 10px 17px;
+
+    border-radius: 20px;
+
+    background: #e8f2ff;
+
+    color: #1769aa;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+}
+
+
+#timer.timer-warning {
+
+    background: #fff3cd;
+
+    color: #a66b00;
+}
+
+
+#timer.timer-danger {
+
+    background: #ffe1e1;
+
+    color: #d32f2f;
+
+    animation: timerPulse 1s infinite;
+}
+
+
+@keyframes timerPulse {
+
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.55;
+    }
+
+    100% {
+        opacity: 1;
+    }
+
+}
+
+
+/* ==========================================================
+   TEST CARD
+   ========================================================== */
+
+.test-card {
+
+    width: 100%;
+
+    max-width: 1150px;
+
+    margin: 0 auto;
+
+    padding: 28px;
+
+    background:
+        rgba(255, 255, 255, 0.78);
+
+    border:
+        1px solid
+        rgba(82, 143, 207, 0.25);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 18px 45px
+        rgba(38, 92, 150, 0.14);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+}
+
+
+/* ==========================================================
+   CATEGORY TABS
+   ========================================================== */
+
+.category-tabs {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+    flex-wrap: wrap;
+}
+
+
+.tab {
+
+    border: none;
+
+    padding: 11px 20px;
+
+    border-radius: 22px;
+
+    background: #e8f1fc;
+
+    color: #41617f;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+
+.tab:hover {
+
+    background: #d9e9fb;
+
+    color: #0877ed;
+
+}
+
+
+.tab.active {
+
+    background:
+        linear-gradient(
+            135deg,
+            #1668ff,
+            #5426d8
+        );
+
+    color: white;
+
+    box-shadow:
+        0 7px 18px
+        rgba(50, 85, 220, 0.25);
+}
+
+
+/* ==========================================================
+   QUESTION CONTAINER
+   ========================================================== */
+
+.question-container {
+
+    background:
+        linear-gradient(
+            145deg,
+            #f9fcff,
+            #e8f3ff
+        );
+
+    border:
+        1px solid
+        rgba(82, 143, 207, 0.25);
+
+    border-radius: 26px;
+
+    padding: 35px 40px;
+
+    min-height: 420px;
+
+    box-shadow:
+        0 15px 40px
+        rgba(38, 92, 150, 0.12);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* ==========================================================
+   DECORATIVE GLOW
+   ========================================================== */
+
+.question-container::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+
+    height: 280px;
+
+    top: -140px;
+
+    right: -90px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(65, 150, 255, 0.18),
+            transparent 70%
+        );
+
+    pointer-events: none;
+}
+
+
+.question-container::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+
+    height: 220px;
+
+    bottom: -120px;
+
+    left: -90px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(75, 130, 255, 0.10),
+            transparent 70%
+        );
+
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   QUESTION NUMBER
+   ========================================================== */
+
+.question-number {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: block;
+
+    width: fit-content;
+
+    margin: 0 auto 22px;
+
+    padding: 8px 17px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #164cff,
+            #5525d8
+        );
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+
+    box-shadow:
+        0 8px 20px
+        rgba(60, 70, 230, 0.25);
+}
+
+
+/* ==========================================================
+   QUESTION TEXT
+   ========================================================== */
+
+.question-text {
+
+    position: relative;
+
+    z-index: 2;
+
+    color: #173f6b;
+
+    font-size: 23px;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    max-width: 850px;
+
+    min-height: 70px;
+
+    margin: 10px auto 30px;
+}
+
+
+/* ==========================================================
+   OPTIONS
+   ========================================================== */
+
+.options {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 780px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 13px;
+}
+
+
+/* ==========================================================
+   OPTION BUTTON
+   ========================================================== */
+
+.option-btn {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 58px;
+
+    padding:
+        12px
+        20px
+        12px
+        68px;
+
+    border:
+        2px solid
+        #c9ddf2;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255, 255, 255, 0.88);
+
+    color: #244d75;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        all 0.25s ease;
+}
+
+
+/* ==========================================================
+   A / B / C / D CIRCLES
+   ========================================================== */
+
+.option-btn::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 14px;
+
+    top: 50%;
+
+    transform:
+        translateY(-50%);
+
+    width: 36px;
+
+    height: 36px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        #e3f0ff;
+
+    color:
+        #1769aa;
+
+    font-size: 14px;
+
+    font-weight: 800;
+}
+
+
+.option-btn[data-option="option_a"]::before {
+    content: "A";
+}
+
+
+.option-btn[data-option="option_b"]::before {
+    content: "B";
+}
+
+
+.option-btn[data-option="option_c"]::before {
+    content: "C";
+}
+
+
+.option-btn[data-option="option_d"]::before {
+    content: "D";
+}
+
+
+/* ==========================================================
+   OPTION HOVER
+   ========================================================== */
+
+.option-btn:hover {
+
+    border-color: #5c9ff0;
+
+    background:
+        #f3f8ff;
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(50, 100, 180, 0.12);
+}
+
+
+/* ==========================================================
+   SELECTED OPTION
+   ========================================================== */
+
+.option-btn.selected {
+
+    border-color: #0877ed;
+
+    background:
+        linear-gradient(
+            90deg,
+            #e5f2ff,
+            #f3f7ff
+        );
+
+    box-shadow:
+        0 7px 22px
+        rgba(30, 120, 230, 0.12);
+}
+
+
+.option-btn.selected::before {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0877ed,
+            #4b5fe8
+        );
+
+    color: white;
+}
+
+
+/* ==========================================================
+   TEST NAVIGATION
+   ========================================================== */
+
+.test-nav {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+
+/* ==========================================================
+   BUTTONS
+   ========================================================== */
+
+.btn {
+
+    min-width: 125px;
+
+    padding: 12px 22px;
+
+    border-radius: 25px;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+
+/* ---------- PRIMARY BUTTON ---------- */
+
+.btn-primary {
+
+    border: none;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1268f3,
+            #4b29d8
+        );
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px
+        rgba(35, 83, 210, 0.22);
+}
+
+
+.btn-primary:hover {
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 11px 25px
+        rgba(35, 83, 210, 0.30);
+}
+
+
+/* ---------- OUTLINE BUTTON ---------- */
+
+.btn-outline {
+
+    border:
+        1.5px solid
+        #7d9bb8;
+
+    background:
+        rgba(255, 255, 255, 0.75);
+
+    color: #355a7d;
+}
+
+
+.btn-outline:hover {
+
+    border-color: #2178df;
+
+    color: #0877ed;
+
+    background: white;
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* ---------- DISABLED BUTTON ---------- */
+
+.btn:disabled {
+
+    opacity: 0.55;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* ==========================================================
+   LOADING / EMPTY MESSAGE
+   ========================================================== */
+
+.question-container .loading,
+.question-container .result-message {
+
+    position: relative;
+
+    z-index: 2;
+
+    color: #355a7d;
+
+    text-align: center;
+
+    font-size: 16px;
+}
+
+
+/* ==========================================================
+   RESPONSIVE - TABLET
+   ========================================================== */
+
+@media (max-width: 800px) {
+
+    .test-page {
+
+        padding:
+            85px
+            4%
+            30px;
+    }
+
+
+    .test-header {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 20px;
+    }
+
+
+    .test-meta {
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    .test-card {
+
+        padding: 18px;
+    }
+
+
+    .question-container {
+
+        padding:
+            30px
+            20px;
+    }
+
+
+    .question-text {
+
+        font-size: 20px;
+    }
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE - MOBILE
+   ========================================================== */
+
+@media (max-width: 500px) {
+
+    .test-page {
+
+        padding:
+            75px
+            15px
+            25px;
+    }
+
+
+    .test-header h2 {
+
+        font-size: 20px;
+    }
+
+
+    .category-tabs {
+
+        gap: 7px;
+    }
+
+
+    .tab {
+
+        padding:
+            9px
+            13px;
+
+        font-size: 12px;
+    }
+
+
+    .question-container {
+
+        padding:
+            25px
+            15px;
+
+        min-height: 400px;
+
+        border-radius: 20px;
+    }
+
+
+    .question-number {
+
+        font-size: 11px;
+
+        padding:
+            7px
+            13px;
+    }
+
+
+    .question-text {
+
+        font-size: 18px;
+
+        min-height: 80px;
+
+        margin-bottom: 25px;
+    }
+
+
+    .option-btn {
+
+        min-height: 54px;
+
+        padding:
+            10px
+            15px
+            10px
+            60px;
+
+        font-size: 14px;
+    }
+
+
+    .option-btn::before {
+
+        left: 11px;
+
+        width: 34px;
+
+        height: 34px;
+    }
+
+
+    .test-nav {
+
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+
+    .test-nav .btn {
+
+        width: 100%;
+    }
+
+}
+
+
+/* ==========================================================
+   HIDE NAVIGATION ON APTITUDE PAGE
+   ========================================================== */
+
+.top-nav {
+
+    display: none !important;
+
+}

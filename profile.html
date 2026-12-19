@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile - Smart Interview Trainer</title>
+
+    <link rel="stylesheet"
+          href="css/profile.css">
+
+</head>
+
+
+<body>
+
+
+    <main class="profile-page">
+
+
+        <!-- ================================
+             PROFILE HEADER
+        ================================= -->
+
+        <section class="profile-hero">
+
+            <div class="profile-avatar">
+                👤
+            </div>
+
+            <div class="profile-info">
+
+                <span class="profile-label">
+                    MY PROFILE
+                </span>
+
+                <h1 id="profileName">
+                    Sathya
+                </h1>
+
+                <p id="profileDegree">
+                    BCA Student
+                </p>
+
+                <span class="profile-email"
+                      id="profileEmail">
+                    sathya@gmail.com
+                </span>
+
+            </div>
+
+            <a href="dashboard.html"
+               class="back-link">
+
+                ← Dashboard
+
+            </a>
+
+        </section>
+
+
+
+        <!-- ================================
+             PROFILE SUMMARY
+        ================================= -->
+
+        <section class="summary-grid">
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon">
+                    🎓
+                </div>
+
+                <div>
+                    <span>Degree</span>
+                    <strong id="summaryDegree">
+                        BCA
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon">
+                    📊
+                </div>
+
+                <div>
+                    <span>CGPA</span>
+                    <strong id="summaryCgpa">
+                        85%
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon">
+                    💻
+                </div>
+
+                <div>
+                    <span>Skills</span>
+                    <strong>
+                        Multiple
+                    </strong>
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ================================
+             PERSONAL INFORMATION
+        ================================= -->
+
+        <section class="profile-card">
+
+            <div class="card-heading">
+
+                <div>
+
+                    <span>
+                        PERSONAL INFORMATION
+                    </span>
+
+                    <h2>
+                        Profile Details
+                    </h2>
+
+                </div>
+
+                <div class="heading-icon">
+                    👤
+                </div>
+
+            </div>
+
+
+            <form id="profileForm">
+
+
+                <div class="form-row">
+
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               disabled>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="form-row">
+
+
+                    <div class="form-group">
+
+                        <label for="degree">
+                            Degree
+                        </label>
+
+                        <input type="text"
+                               id="degree"
+                               name="degree"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="cgpa">
+                            CGPA
+                        </label>
+
+                        <input type="number"
+                               step="0.01"
+                               min="0"
+                               max="10"
+                               id="cgpa"
+                               name="cgpa"
+                               required>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label for="skills">
+                        Skills
+                    </label>
+
+                    <input type="text"
+                           id="skills"
+                           name="skills"
+                           placeholder="Java, Python, HTML, CSS, PHP...">
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label for="projects">
+                        Projects
+                    </label>
+
+                    <textarea id="projects"
+                              name="projects"
+                              rows="4"
+                              placeholder="Briefly describe your projects..."></textarea>
+
+                </div>
+
+
+
+                <div id="profileMessage"
+                     class="form-message">
+                </div>
+
+
+
+                <button type="submit"
+                        class="save-btn">
+
+                    Save Changes
+
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+
+        <!-- ================================
+             CHANGE PASSWORD
+        ================================= -->
+
+        <section class="profile-card password-card">
+
+
+            <div class="card-heading">
+
+                <div>
+
+                    <span>
+                        ACCOUNT SECURITY
+                    </span>
+
+                    <h2>
+                        Change Password
+                    </h2>
+
+                </div>
+
+                <div class="heading-icon">
+                    🔐
+                </div>
+
+            </div>
+
+
+
+            <form id="passwordForm">
+
+
+                <div class="form-row">
+
+
+                    <div class="form-group">
+
+                        <label for="current_password">
+                            Current Password
+                        </label>
+
+                        <input type="password"
+                               id="current_password"
+                               name="current_password"
+                               placeholder="Enter current password"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="new_password">
+                            New Password
+                        </label>
+
+                        <input type="password"
+                               id="new_password"
+                               name="new_password"
+                               placeholder="Enter new password"
+                               required>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label for="confirm_new_password">
+                        Confirm New Password
+                    </label>
+
+                    <input type="password"
+                           id="confirm_new_password"
+                           name="confirm_new_password"
+                           placeholder="Re-enter new password"
+                           required>
+
+                </div>
+
+
+
+                <div id="passwordMessage"
+                     class="form-message">
+                </div>
+
+
+
+                <button type="submit"
+                        class="save-btn">
+
+                    Update Password
+
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+
+        <!-- ================================
+             FOOTER MESSAGE
+        ================================= -->
+
+        <section class="profile-footer">
+
+            <h3>
+                Build your profile. Build your career. 🚀
+            </h3>
+
+            <p>
+                Keep your information updated to get better
+                interview preparation and career guidance.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="js/profile.js"></script>
+
+</body>
+
+</html>

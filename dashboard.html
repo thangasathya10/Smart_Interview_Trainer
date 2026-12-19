@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - Smart Interview Trainer</title>
+
+    <link rel="stylesheet"
+          href="css/dashboard.css?v=5">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         NAVBAR
+    ===================================================== -->
+
+    <header class="navbar">
+
+
+       
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav-links">
+
+
+            <a href="dashboard.html"
+               class="active">
+
+                <span>📊</span>
+                Dashboard
+
+            </a>
+
+
+            <a href="index.html">
+
+                <span>🏠</span>
+                Home
+
+            </a>
+
+
+            <a href="about.html">
+
+                <span>ℹ️</span>
+                About
+
+            </a>
+
+
+            <a href="help.html">
+
+                <span>❓</span>
+                Help
+
+            </a>
+
+
+            <a href="profile.html">
+
+                <span>👤</span>
+                Profile
+
+            </a>
+
+
+            <button class="logout-btn"
+                    type="button"
+                    onclick="logout()">
+
+                <span>↪</span>
+                Logout
+
+            </button>
+
+
+        </nav>
+
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN DASHBOARD
+    ===================================================== -->
+
+    <main class="dashboard">
+
+
+
+        <!-- =================================================
+             WELCOME SECTION
+        ================================================== -->
+
+        <section class="welcome-section">
+
+
+            <div class="welcome-content">
+
+
+                <span class="welcome-small">
+                    SMART INTERVIEW TRAINER
+                </span>
+
+
+                <h1>
+                    Welcome Back!
+                </h1>
+
+
+                <p>
+                    Continue your interview preparation and
+                    improve your skills step by step.
+                </p>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 PROGRESS BOX
+            ================================================== -->
+
+            <div class="progress-box">
+
+
+                <div class="progress-header">
+
+                    <span>
+                        Your Progress
+                    </span>
+
+                    <strong id="progressPercentage">
+                        0%
+                    </strong>
+
+                </div>
+
+
+                <div class="progress-bar">
+
+                    <div class="progress"
+                         id="progressBar">
+                    </div>
+
+                </div>
+
+
+                <div class="progress-text">
+
+                    Tasks Completed:
+                    <b id="tasksCompleted">0</b> / 3
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- =================================================
+             INTERVIEW PREPARATION
+        ================================================== -->
+
+        <section class="tasks-section">
+
+
+            <div class="section-heading">
+
+
+                <div>
+
+                    <h2>
+                        Interview Preparation
+                    </h2>
+
+
+                    <p>
+                        Complete all three tasks to finish
+                        your interview preparation.
+                    </p>
+
+                </div>
+
+
+                <div class="task-count">
+
+                    <span id="taskCountText">
+                        0 / 3 Completed
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 TASK GRID
+            ================================================== -->
+
+            <div class="task-grid">
+
+
+
+                <!-- =============================================
+                     APTITUDE
+                ============================================== -->
+
+                <div class="task-card">
+
+
+                    <div class="task-icon">
+                        🧠
+                    </div>
+
+
+                    <div class="task-content">
+
+
+                        <span class="task-type">
+                            ASSESSMENT
+                        </span>
+
+
+                        <h3>
+                            Aptitude Assessment
+                        </h3>
+
+
+                        <p>
+                            Test your quantitative, logical
+                            reasoning and verbal ability skills.
+                        </p>
+
+
+                        <div class="task-info">
+
+                            <span>
+                                📝 3 Sections
+                            </span>
+
+                            <span>
+                                ❓ 10 Questions Each
+                            </span>
+
+                        </div>
+
+
+                        <button class="start-btn"
+                                id="aptitudeBtn"
+                                type="button"
+                                onclick="startTask('aptitude')">
+
+                            Start Task →
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <!-- =============================================
+                     TECHNICAL
+                ============================================== -->
+
+                <div class="task-card">
+
+
+                    <div class="task-icon">
+                        💻
+                    </div>
+
+
+                    <div class="task-content">
+
+
+                        <span class="task-type">
+                            INTERVIEW
+                        </span>
+
+
+                        <h3>
+                            Technical Interview
+                        </h3>
+
+
+                        <p>
+                            Practice technical interview
+                            questions and improve your
+                            technical knowledge.
+                        </p>
+
+
+                        <div class="task-info">
+
+                            <span>
+                                💡 Technical Questions
+                            </span>
+
+                            <span>
+                                🎯 Interview Practice
+                            </span>
+
+                        </div>
+
+
+                        <button class="start-btn"
+                                id="technicalBtn"
+                                type="button"
+                                onclick="startTask('technical')">
+
+                            Start Task →
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <!-- =============================================
+                     HR
+                ============================================== -->
+
+                <div class="task-card">
+
+
+                    <div class="task-icon">
+                        👥
+                    </div>
+
+
+                    <div class="task-content">
+
+
+                        <span class="task-type">
+                            INTERVIEW
+                        </span>
+
+
+                        <h3>
+                            HR Interview
+                        </h3>
+
+
+                        <p>
+                            Practice common HR interview
+                            questions and improve your
+                            communication skills.
+                        </p>
+
+
+                        <div class="task-info">
+
+                            <span>
+                                💬 HR Questions
+                            </span>
+
+                            <span>
+                                🎤 Voice Interview Practice
+                            </span>
+
+                        </div>
+
+
+                        <button class="start-btn"
+                                id="hrBtn"
+                                type="button"
+                                onclick="startTask('hr')">
+
+                            Start Task →
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =================================================
+             MOTIVATION
+        ================================================== -->
+
+        <section class="motivation-section">
+
+
+            <h2>
+                Keep Going! 🚀
+            </h2>
+
+
+            <p>
+                Every practice session brings you one step
+                closer to becoming interview-ready.
+            </p>
+
+
+        </section>
+
+
+    </main>
+
+
+
+
+    <!-- =====================================================
+         MAIN SCRIPT
+    ===================================================== -->
+
+    <script src="js/script.js?v=2"></script>
+
+
+
+    <!-- =====================================================
+         DASHBOARD SCRIPT
+    ===================================================== -->
+
+    <script>
+
+
+        /* =====================================================
+           START TASK
+        ===================================================== */
+
+        function startTask(task) {
+
+
+            if (task === "aptitude") {
+
+                window.location.href =
+                    "aptitude.html";
+
+            }
+
+
+            else if (task === "technical") {
+
+                window.location.href =
+                    "technical.html";
+
+            }
+
+
+            else if (task === "hr") {
+
+                window.location.href =
+                    "interview.html?type=hr";
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           LOGOUT
+        ===================================================== */
+
+        function logout() {
+
+
+            /*
+               Clear task completion status
+            */
+
+            localStorage.removeItem(
+                "aptitudeAssessmentCompleted"
+            );
+
+
+            localStorage.removeItem(
+                "technicalCompleted"
+            );
+
+
+            localStorage.removeItem(
+                "hrCompleted"
+            );
+
+
+            /*
+               Go back to home page
+            */
+
+            window.location.href =
+                "index.html";
+
+        }
+
+
+
+        /* =====================================================
+           UPDATE DASHBOARD
+        ===================================================== */
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+
+                let completed = 0;
+
+
+
+                /* =============================================
+                   CHECK APTITUDE
+                ============================================== */
+
+                if (
+                    localStorage.getItem(
+                        "aptitudeAssessmentCompleted"
+                    ) === "true"
+                ) {
+
+                    completed++;
+
+                }
+
+
+
+                /* =============================================
+                   CHECK TECHNICAL
+                ============================================== */
+
+                if (
+                    localStorage.getItem(
+                        "technicalCompleted"
+                    ) === "true"
+                ) {
+
+                    completed++;
+
+                }
+
+
+
+                /* =============================================
+                   CHECK HR
+                ============================================== */
+
+                if (
+                    localStorage.getItem(
+                        "hrCompleted"
+                    ) === "true"
+                ) {
+
+                    completed++;
+
+                }
+
+
+
+                /* =============================================
+                   CALCULATE PROGRESS
+                ============================================== */
+
+                const progress =
+                    Math.round(
+                        (completed / 3) * 100
+                    );
+
+
+
+                /* =============================================
+                   UPDATE PERCENTAGE
+                ============================================== */
+
+                const progressPercentage =
+                    document.getElementById(
+                        "progressPercentage"
+                    );
+
+
+                if (progressPercentage) {
+
+                    progressPercentage.textContent =
+                        progress + "%";
+
+                }
+
+
+
+                /* =============================================
+                   UPDATE PROGRESS BAR
+                ============================================== */
+
+                const progressBar =
+                    document.getElementById(
+                        "progressBar"
+                    );
+
+
+                if (progressBar) {
+
+                    progressBar.style.width =
+                        progress + "%";
+
+                }
+
+
+
+                /* =============================================
+                   UPDATE TASK COUNT
+                ============================================== */
+
+                const tasksCompleted =
+                    document.getElementById(
+                        "tasksCompleted"
+                    );
+
+
+                if (tasksCompleted) {
+
+                    tasksCompleted.textContent =
+                        completed;
+
+                }
+
+
+
+                /* =============================================
+                   UPDATE TASK COUNT TEXT
+                ============================================== */
+
+                const taskCountText =
+                    document.getElementById(
+                        "taskCountText"
+                    );
+
+
+                if (taskCountText) {
+
+                    taskCountText.textContent =
+                        completed + " / 3 Completed";
+
+                }
+
+
+
+                /* =============================================
+                   APTITUDE COMPLETED
+                ============================================== */
+
+                const aptitudeBtn =
+                    document.getElementById(
+                        "aptitudeBtn"
+                    );
+
+
+                if (
+                    aptitudeBtn &&
+                    localStorage.getItem(
+                        "aptitudeAssessmentCompleted"
+                    ) === "true"
+                ) {
+
+                    aptitudeBtn.textContent =
+                        "✓ Completed";
+
+                    aptitudeBtn.disabled =
+                        true;
+
+                }
+
+
+
+                /* =============================================
+                   TECHNICAL COMPLETED
+                ============================================== */
+
+                const technicalBtn =
+                    document.getElementById(
+                        "technicalBtn"
+                    );
+
+
+                if (
+                    technicalBtn &&
+                    localStorage.getItem(
+                        "technicalCompleted"
+                    ) === "true"
+                ) {
+
+                    technicalBtn.textContent =
+                        "✓ Completed";
+
+                    technicalBtn.disabled =
+                        true;
+
+                }
+
+
+
+                /* =============================================
+                   HR COMPLETED
+                ============================================== */
+
+                const hrBtn =
+                    document.getElementById(
+                        "hrBtn"
+                    );
+
+
+                if (
+                    hrBtn &&
+                    localStorage.getItem(
+                        "hrCompleted"
+                    ) === "true"
+                ) {
+
+                    hrBtn.textContent =
+                        "✓ Completed";
+
+                    hrBtn.disabled =
+                        true;
+
+                }
+
+
+            }
+        );
+
+    </script>
+
+
+</body>
+
+</html>

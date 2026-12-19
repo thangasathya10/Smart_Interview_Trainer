@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient( 135deg, #0f4c81, #eff6ff );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+
+.forgot-container {
+    width: 100%;
+    padding: 20px;
+}
+
+/* White box */
+
+.forgot-box {
+    width: 100%;
+    max-width: 430px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Lock icon */
+
+.icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #e8f1ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+/* Heading */
+
+.forgot-box h1 {
+    text-align: center;
+    color: #1769e0;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+/* Subtitle */
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Form group */
+
+.form-group {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+    /* Label */
+
+    .form-group label {
+        display: block;
+        color: #333;
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    /* Email input */
+
+    .form-group input {
+        display: block;
+        width: 100%;
+        height: 48px;
+        padding: 0 14px;
+        border: 1px solid #ccd5e0;
+        border-radius: 8px;
+        background: #ffffff;
+        color: #333;
+        font-size: 15px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+        /* Placeholder */
+
+        .form-group input::placeholder {
+            color: #9aa4b2;
+        }
+
+        /* Input focus */
+
+        .form-group input:focus {
+            border-color: #1769e0;
+            box-shadow: 0 0 0 3px rgba(23, 105, 224, 0.10);
+        }
+
+/* Continue button */
+
+#continueBtn {
+    display: block;
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 8px;
+    background: #1769e0;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    /* Button hover */
+
+    #continueBtn:hover {
+        background: #0d56c7;
+        transform: translateY(-1px);
+        box-shadow: 0 6px 15px rgba(23, 105, 224, 0.20);
+    }
+
+/* Message */
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+    min-height: 20px;
+    color: #1769e0;
+    font-size: 14px;
+}
+
+/* Back to login */
+
+.back-login {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #1769e0;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+    .back-login:hover {
+        text-decoration: underline;
+    }
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .forgot-container {
+        padding: 15px;
+    }
+
+    .forgot-box {
+        padding: 32px 22px;
+        border-radius: 15px;
+    }
+
+        .forgot-box h1 {
+            font-size: 26px;
+        }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .icon {
+        width: 58px;
+        height: 58px;
+        font-size: 27px;
+    }
+}

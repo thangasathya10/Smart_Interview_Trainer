@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard - Smart Interview Trainer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <section class="admin-page">
+    <aside class="admin-sidebar">
+      <h3 class="admin-logo">Admin Panel</h3>
+      <nav class="admin-nav">
+        <a href="#" class="admin-link active" data-section="users">User Management</a>
+        <a href="#" class="admin-link" data-section="aptitude-questions">Aptitude Questions</a>
+        <a href="#" class="admin-link" data-section="technical-questions">Technical Questions</a>
+        <a href="#" class="admin-link" data-section="hr-questions">HR Questions</a>
+        <a href="#" class="admin-link" data-section="assessments">Assessment Monitoring</a>
+        <a href="#" class="admin-link" data-section="reports">Report Monitoring</a>
+      </nav>
+      <a href="index.html" class="back-link">&larr; Exit Admin</a>
+    </aside>
+
+    <main class="admin-content">
+      <header class="admin-header">
+        <h2 id="sectionTitle">User Management</h2>
+        <button class="btn btn-primary" id="addNewBtn">+ Add New</button>
+      </header>
+
+      <table class="admin-table" id="adminTable">
+        <thead>
+          <tr id="tableHeadRow">
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Registered On</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <!-- Rows populated dynamically from admin.php -->
+          <tr>
+            <td colspan="5" class="empty-row">Loading data...</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

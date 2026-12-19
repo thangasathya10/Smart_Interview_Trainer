@@ -1,0 +1,474 @@
+/* =========================================
+   HR RESULT
+   SIMPLE FULL SCREEN DESIGN
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+
+body {
+
+    overflow: hidden;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+
+        radial-gradient(
+            circle at 10% 20%,
+            #b9e9ff,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 90% 20%,
+            #d9c8ff,
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            #e9f9ff,
+            #ffffff,
+            #edf5ff
+        );
+
+    position: relative;
+}
+
+
+/* =========================================
+   RESULT PAGE
+========================================= */
+
+.result-page {
+
+    position: relative;
+
+    z-index: 10;
+
+    width: 100%;
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   SUCCESS ICON
+========================================= */
+
+.success-icon {
+
+    width: 80px;
+
+    height: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    margin-bottom: 18px;
+
+    color: white;
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #158ff2,
+            #6038e8
+        );
+
+    box-shadow:
+
+        0 10px 30px
+        rgba(45, 115, 240, 0.35);
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.result-page h1 {
+
+    font-size: 40px;
+
+    color: #103f8f;
+
+    font-weight: 750;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.subtitle {
+
+    font-size: 17px;
+
+    line-height: 1.5;
+
+    color: #63778a;
+
+    margin-bottom: 22px;
+
+    max-width: 650px;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status-box {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(219, 245, 255, 0.85);
+
+    border:
+        1px solid
+        rgba(100, 190, 230, 0.3);
+
+    color: #287096;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+}
+
+
+.status-dot {
+
+    width: 9px;
+
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #10c982;
+
+    box-shadow:
+        0 0 10px
+        rgba(16, 201, 130, 0.7);
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.dashboard-btn {
+
+    width: 210px;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 13px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #08b9f2,
+            #0879eb
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+
+        0 10px 25px
+        rgba(0, 125, 230, 0.3);
+
+    transition: 0.2s ease;
+}
+
+
+.dashboard-btn span {
+
+    margin-left: 8px;
+
+    font-size: 17px;
+}
+
+
+.dashboard-btn:hover {
+
+    transform:
+        translateY(-3px);
+}
+
+
+/* =========================================
+   CONFETTI
+========================================= */
+
+.confetti {
+
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 3;
+}
+
+
+.confetti span {
+
+    position: absolute;
+
+    top: -40px;
+
+    width: 12px;
+
+    height: 20px;
+
+    border-radius: 2px;
+
+    animation:
+        fall 6s linear infinite;
+}
+
+
+.confetti span:nth-child(1) {
+    left: 5%;
+    background: #ff277d;
+}
+
+.confetti span:nth-child(2) {
+    left: 15%;
+    background: #008cff;
+    animation-delay: 1s;
+}
+
+.confetti span:nth-child(3) {
+    left: 25%;
+    background: #ffc400;
+    animation-delay: 2s;
+}
+
+.confetti span:nth-child(4) {
+    left: 35%;
+    background: #873cff;
+    animation-delay: 3s;
+}
+
+.confetti span:nth-child(5) {
+    left: 45%;
+    background: #00c98b;
+    animation-delay: 1.5s;
+}
+
+.confetti span:nth-child(6) {
+    left: 55%;
+    background: #ff6238;
+    animation-delay: 2.5s;
+}
+
+.confetti span:nth-child(7) {
+    left: 65%;
+    background: #168df0;
+    animation-delay: 4s;
+}
+
+.confetti span:nth-child(8) {
+    left: 75%;
+    background: #f000a8;
+    animation-delay: 1s;
+}
+
+.confetti span:nth-child(9) {
+    left: 82%;
+    background: #ffd000;
+    animation-delay: 3s;
+}
+
+.confetti span:nth-child(10) {
+    left: 90%;
+    background: #00b9d4;
+    animation-delay: 2s;
+}
+
+.confetti span:nth-child(11) {
+    left: 30%;
+    background: #ff4081;
+    animation-delay: 4s;
+}
+
+.confetti span:nth-child(12) {
+    left: 70%;
+    background: #743cff;
+    animation-delay: 1s;
+}
+
+
+/* =========================================
+   FALL ANIMATION
+========================================= */
+
+@keyframes fall {
+
+    0% {
+
+        transform:
+            translateY(-50px)
+            rotate(0deg);
+
+    }
+
+    100% {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+    }
+
+}
+
+
+/* =========================================
+   WAVES
+========================================= */
+
+.wave {
+
+    position: fixed;
+
+    bottom: -180px;
+
+    width: 650px;
+
+    height: 300px;
+
+    border-radius: 50%;
+
+    z-index: 1;
+
+    opacity: 0.55;
+}
+
+
+.wave-left {
+
+    left: -250px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #b5ecff,
+            #35b5f5
+        );
+}
+
+
+.wave-right {
+
+    right: -250px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #a6dcff,
+            #7565ed
+        );
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .result-page h1 {
+
+        font-size: 28px;
+
+    }
+
+
+    .subtitle {
+
+        font-size: 14px;
+
+        padding: 0 20px;
+
+    }
+
+
+    .success-icon {
+
+        width: 70px;
+
+        height: 70px;
+
+        font-size: 34px;
+
+    }
+
+}

@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Overall Performance Dashboard</title>
+
+    <link rel="stylesheet"
+          href="css/performance.css">
+</head>
+
+
+<body>
+
+<div class="performance-page">
+
+
+    <!-- =====================================================
+         TOP BAR
+    ====================================================== -->
+
+    <header class="topbar">
+
+        <div class="topbar-space"></div>
+
+        <div class="student-area">
+
+            <span class="student-icon">
+                👤
+            </span>
+
+            <span>
+                Hello, Student
+            </span>
+
+            <span class="down-arrow">
+                ⌄
+            </span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         PAGE HEADER
+    ====================================================== -->
+
+    <section class="main-header">
+
+        <div class="header-left">
+
+            <div class="trophy-circle">
+                🏆
+            </div>
+
+
+            <div class="header-text">
+
+                <h1>
+                    Overall Performance Dashboard
+                </h1>
+
+                <p>
+                    Track your progress and see how you performed
+                    in each section of the Smart Interview Trainer.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="header-message">
+
+            <div class="great-job">
+                Great job!
+            </div>
+
+            <div
+                class="completed-message"
+                id="headerMessage">
+
+                Loading your performance...
+
+            </div>
+
+            <div class="party-icon">
+                🎉
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SUMMARY CARDS
+    ====================================================== -->
+
+    <section class="summary-row">
+
+
+        <!-- APTITUDE -->
+
+        <div class="summary-card aptitude-card">
+
+            <div class="round-icon purple-icon">
+                🎯
+            </div>
+
+
+            <div class="summary-details">
+
+                <h3>
+                    Aptitude Score
+                </h3>
+
+
+                <div
+                    class="big-value"
+                    id="aptitudeScore">
+
+                    0%
+
+                </div>
+
+
+                <p id="aptitudeSummary">
+                    Loading...
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- TECHNICAL -->
+
+        <div class="summary-card technical-card">
+
+            <div class="round-icon green-icon">
+                &lt;/&gt;
+            </div>
+
+
+            <div class="summary-details">
+
+                <h3>
+                    Technical Score
+                </h3>
+
+
+                <div
+                    class="big-value"
+                    id="technicalScore">
+
+                    0%
+
+                </div>
+
+
+                <p id="technicalSummary">
+                    Loading...
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- HR -->
+
+        <div class="summary-card hr-card">
+
+            <div class="round-icon orange-icon">
+                👤
+            </div>
+
+
+            <div class="summary-details">
+
+                <h3>
+                    HR Interview
+                </h3>
+
+
+                <div
+                    class="big-value completed-text"
+                    id="hrStatus">
+
+                    Pending
+
+                </div>
+
+
+                <p>
+                    Interview completed
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SELF INTRODUCTION -->
+
+        <div class="summary-card introduction-card">
+
+            <div class="round-icon blue-icon">
+                💬
+            </div>
+
+
+            <div class="summary-details">
+
+                <h3>
+                    Self Introduction
+                </h3>
+
+
+                <div
+                    class="big-value completed-text"
+                    id="introStatus">
+
+                    Pending
+
+                </div>
+
+
+                <p>
+                    Voice input
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         OVERALL PERFORMANCE
+    ====================================================== -->
+
+    <section class="overall-box">
+
+
+        <!-- PROGRESS CIRCLE -->
+
+        <div class="progress-wrapper">
+
+            <div
+                class="progress-circle"
+                id="progressCircle">
+
+
+                <div class="circle-center">
+
+                    <div
+                        class="percentage"
+                        id="overallPercentage">
+
+                        0%
+
+                    </div>
+
+
+                    <div class="progress-label">
+                        Overall Progress
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PERFORMANCE CONTENT -->
+
+        <div class="overall-right">
+
+            <h2>
+                Your Overall Performance
+            </h2>
+
+
+            <p id="overallMessage">
+                Loading your performance...
+            </p>
+
+
+
+            <!-- TRACKER -->
+
+            <div class="tracker">
+
+
+                <!-- APTITUDE -->
+
+                <div class="tracker-item">
+
+                    <div
+                        class="check-circle"
+                        id="aptitudeCheck">
+
+                        ✓
+
+                    </div>
+
+
+                    <div class="tracker-title">
+                        Aptitude
+                    </div>
+
+
+                    <div
+                        class="tracker-status"
+                        id="aptitudeTrackerStatus">
+
+                        Pending
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="tracker-line"
+                    id="line1">
+                </div>
+
+
+
+                <!-- TECHNICAL -->
+
+                <div class="tracker-item">
+
+                    <div
+                        class="check-circle"
+                        id="technicalCheck">
+
+                        ✓
+
+                    </div>
+
+
+                    <div class="tracker-title">
+                        Technical Interview
+                    </div>
+
+
+                    <div
+                        class="tracker-status"
+                        id="technicalTrackerStatus">
+
+                        Pending
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="tracker-line"
+                    id="line2">
+                </div>
+
+
+
+                <!-- HR -->
+
+                <div class="tracker-item">
+
+                    <div
+                        class="check-circle"
+                        id="hrCheck">
+
+                        ✓
+
+                    </div>
+
+
+                    <div class="tracker-title">
+                        HR Interview
+                    </div>
+
+
+                    <div
+                        class="tracker-status"
+                        id="hrTrackerStatus">
+
+                        Pending
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="tracker-line"
+                    id="line3">
+                </div>
+
+
+
+                <!-- SELF INTRODUCTION -->
+
+                <div class="tracker-item">
+
+                    <div
+                        class="check-circle"
+                        id="introCheck">
+
+                        ✓
+
+                    </div>
+
+
+                    <div class="tracker-title">
+                        Self Introduction
+                    </div>
+
+
+                    <div
+                        class="tracker-status"
+                        id="introTrackerStatus">
+
+                        Pending
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         DETAIL CARDS
+    ====================================================== -->
+
+    <section class="details-row">
+
+
+        <!-- APTITUDE -->
+
+        <div class="detail-card">
+
+            <div class="detail-heading">
+
+                <div class="detail-round purple-icon">
+                    🎯
+                </div>
+
+
+                <div>
+
+                    <h2>
+                        Aptitude
+                    </h2>
+
+
+                    <span
+                        class="completed-badge"
+                        id="aptitudeBadge">
+
+                        Pending
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="score-line">
+
+                <span>
+                    Score:
+                </span>
+
+
+                <strong id="aptitudeDetailScore">
+                    0%
+                </strong>
+
+            </div>
+
+
+            <div
+                class="score-sub"
+                id="aptitudeDetailText">
+
+                No result available
+
+            </div>
+
+
+            <div class="bar-background">
+
+                <div
+                    class="aptitude-progress"
+                    id="aptitudeBar">
+
+                </div>
+
+            </div>
+
+
+            <p
+                class="card-description"
+                id="aptitudeDescription">
+
+                Your aptitude result will appear here.
+
+            </p>
+
+
+            <button
+                class="details-button blue-button"
+                onclick="openAptitude()">
+
+                <span>
+                    View Details
+                </span>
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+        </div>
+
+
+
+        <!-- TECHNICAL -->
+
+        <div class="detail-card">
+
+            <div class="detail-heading">
+
+                <div class="detail-round green-icon">
+                    &lt;/&gt;
+                </div>
+
+
+                <div>
+
+                    <h2>
+                        Technical Interview
+                    </h2>
+
+
+                    <span
+                        class="completed-badge"
+                        id="technicalBadge">
+
+                        Pending
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="score-line">
+
+                <span>
+                    Score:
+                </span>
+
+
+                <strong id="technicalDetailScore">
+                    0%
+                </strong>
+
+            </div>
+
+
+            <div
+                class="score-sub"
+                id="technicalDetailText">
+
+                No result available
+
+            </div>
+
+
+            <div class="bar-background">
+
+                <div
+                    class="technical-progress"
+                    id="technicalBar">
+
+                </div>
+
+            </div>
+
+
+            <p
+                class="card-description"
+                id="technicalDescription">
+
+                Your technical interview result will appear here.
+
+            </p>
+
+
+            <button
+                class="details-button green-button"
+                onclick="openTechnical()">
+
+                <span>
+                    View Details
+                </span>
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+        </div>
+
+
+
+        <!-- HR -->
+
+        <div class="detail-card">
+
+            <div class="detail-heading">
+
+                <div class="detail-round orange-icon">
+                    👤
+                </div>
+
+
+                <div>
+
+                    <h2>
+                        HR Interview
+                    </h2>
+
+
+                    <span
+                        class="completed-badge"
+                        id="hrBadge">
+
+                        Pending
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="score-line">
+
+                <span>
+                    Status:
+                </span>
+
+
+                <strong id="hrDetailStatus">
+                    Pending
+                </strong>
+
+            </div>
+
+
+            <div
+                class="score-sub"
+                id="hrDetailText">
+
+                Interview not completed
+
+            </div>
+
+
+            <div class="bar-background">
+
+                <div
+                    class="hr-progress"
+                    id="hrBar">
+
+                </div>
+
+            </div>
+
+
+            <p
+                class="card-description"
+                id="hrDescription">
+
+                Complete the HR interview section.
+
+            </p>
+
+
+            <button
+                class="details-button orange-button"
+                onclick="openHR()">
+
+                <span>
+                    View Details
+                </span>
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+        </div>
+
+
+
+        <!-- SELF INTRODUCTION -->
+
+        <div class="detail-card">
+
+            <div class="detail-heading">
+
+                <div class="detail-round blue-icon">
+                    💬
+                </div>
+
+
+                <div>
+
+                    <h2>
+                        Self Introduction
+                    </h2>
+
+
+                    <span
+                        class="completed-badge"
+                        id="introBadge">
+
+                        Pending
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="score-line">
+
+                <span>
+                    Status:
+                </span>
+
+
+                <strong id="introDetailStatus">
+                    Pending
+                </strong>
+
+            </div>
+
+
+            <div
+                class="score-sub"
+                id="introDetailText">
+
+                Self introduction not submitted
+
+            </div>
+
+
+            <div class="bar-background">
+
+                <div
+                    class="introduction-progress"
+                    id="introBar">
+
+                </div>
+
+            </div>
+
+
+            <p
+                class="card-description"
+                id="introDescription">
+
+                Your self introduction has not been submitted yet.
+
+            </p>
+
+
+            <button
+                class="details-button blue-button"
+                onclick="openHR()">
+
+                <span>
+                    View Details
+                </span>
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         BOTTOM SECTION
+    ====================================================== -->
+
+    <section class="bottom-row">
+
+
+        <!-- STRENGTHS -->
+
+        <div class="bottom-card strengths-card">
+
+            <div class="bottom-heading">
+
+                <span class="star">
+                    ☆
+                </span>
+
+
+                <h2>
+                    Your Strengths
+                </h2>
+
+            </div>
+
+
+            <div
+                class="bottom-list"
+                id="strengthsList">
+
+                <p>
+                    Loading strengths...
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- AREAS TO IMPROVE -->
+
+        <div class="bottom-card improvement-card">
+
+            <div class="bottom-heading">
+
+                <span class="bulb">
+                    💡
+                </span>
+
+
+                <h2>
+                    Areas to Improve
+                </h2>
+
+            </div>
+
+
+            <div
+                class="bottom-list"
+                id="improvementList">
+
+                <p>
+                    Loading suggestions...
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- KEEP GOING -->
+
+        <div class="bottom-card keep-card">
+
+            <div class="rocket">
+                🚀
+            </div>
+
+
+            <h2>
+                Keep Going!
+            </h2>
+
+
+            <p>
+                You're one step closer to achieving your goals.
+            </p>
+
+
+            <button onclick="goDashboard()">
+                Back to Dashboard
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+<script src="js/performance.js"></script>
+
+</body>
+
+</html>

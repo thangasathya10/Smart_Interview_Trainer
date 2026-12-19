@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aptitude Test - Smart Interview Trainer</title>
+<link rel="stylesheet" href="css/aptitude.css?v=3">
+</head>
+<body>
+  <section class="test-page">
+    <header class="test-header">
+      <h2>Aptitude Assessment</h2>
+      <div class="test-meta">
+        <span id="questionCounter">Question 1 of 10</span>
+        <span id="timer">Time Left: 60:00</span>
+      </div>
+    </header>
+
+    <div class="test-card">
+      <div class="category-tabs">
+        <button class="tab active" data-category="quantitative">Quantitative</button>
+        <button class="tab" data-category="logical">Logical Reasoning</button>
+        <button class="tab" data-category="verbal">Verbal Ability</button>
+      </div>
+
+      <div id="questionContainer" class="question-container">
+
+    <div class="question-number" id="questionNumber">
+        QUESTION 01
+    </div>
+
+    <p class="question-text" id="questionText">
+        Loading question...
+    </p>
+
+    <div class="options" id="optionsContainer">
+    </div>
+
+</div>
+
+      <div class="test-nav">
+        <button id="prevBtn" class="btn btn-outline">Previous</button>
+        <button id="nextBtn" class="btn btn-primary">Next</button>
+        <button id="submitBtn" class="btn btn-primary" style="display:none;">Submit Test</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/aptitude.js"></script>
+</body>
+</html>

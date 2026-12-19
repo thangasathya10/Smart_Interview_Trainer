@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>HR Interview - Smart Interview Trainer</title>
+
+    <link
+        rel="stylesheet"
+        href="css/interview.css">
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            Smart Interview Trainer
+        </div>
+
+        <div class="header-right">
+
+            <span>
+                HR Interview
+            </span>
+
+            <button
+                class="dashboard-btn"
+                type="button"
+                onclick="goDashboard()">
+
+                Dashboard
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="container">
+
+
+        <h1>
+            HR Interview
+        </h1>
+
+
+        <p class="subtitle">
+            Complete your self introduction and answer the HR interview questions.
+        </p>
+
+
+        <!-- ==================================================
+             SELF INTRODUCTION
+        =================================================== -->
+
+        <section
+            id="introSection"
+            class="intro-card">
+
+
+            <div class="section-title">
+                Self Introduction
+            </div>
+
+
+            <p class="instruction">
+                Introduce yourself using your microphone.
+                Your speech will automatically be converted into text.
+            </p>
+
+
+            <!-- STATUS -->
+
+            <div
+                id="speechStatus"
+                class="speech-status">
+
+                Ready to start
+
+            </div>
+
+
+            <!-- INTRODUCTION TEXT -->
+
+            <textarea
+                id="introAnswer"
+                class="intro-textarea"
+                rows="8"
+                placeholder="Your spoken introduction will appear here..."></textarea>
+
+
+            <!-- VOICE BUTTONS -->
+
+            <div class="voice-buttons">
+
+
+                <button
+                    id="startIntroSpeechBtn"
+                    class="voice-btn start"
+                    type="button"
+                    onclick="startIntroSpeech()">
+
+                    🎤 Start Speaking
+
+                </button>
+
+
+                <button
+                    id="stopIntroSpeechBtn"
+                    class="voice-btn stop"
+                    type="button"
+                    onclick="stopIntroSpeech()"
+                    disabled>
+
+                    ⏹ Stop Speaking
+
+                </button>
+
+            </div>
+
+
+            <!-- CONTINUE -->
+
+            <div class="intro-actions">
+
+                <button
+                    id="continueIntroBtn"
+                    class="continue-btn"
+                    type="button"
+                    onclick="submitIntroduction()">
+
+                    Continue to HR Interview →
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             HR INTERVIEW
+        =================================================== -->
+
+        <section
+            id="interviewSection"
+            class="interview-card"
+            style="display: none;">
+
+
+            <!-- QUESTION HEADER -->
+
+            <div class="question-header">
+
+
+                <span id="questionCounter">
+                    Question 1 of 10
+                </span>
+
+
+                <span id="timer">
+                    Time Left: 20:00
+                </span>
+
+
+            </div>
+
+
+            <!-- QUESTION -->
+
+            <div class="question-box">
+
+
+                <div
+                    id="questionNumber"
+                    class="question-number">
+
+                    QUESTION 01
+
+                </div>
+
+
+                <h2 id="questionText">
+                    Loading question...
+                </h2>
+
+
+            </div>
+
+
+            <!-- ANSWER -->
+
+            <div class="answer-section">
+
+
+                <label for="answer">
+                    Your Answer
+                </label>
+
+
+                <textarea
+                    id="answer"
+                    rows="7"
+                    placeholder="Type your answer or use voice recognition..."></textarea>
+
+
+                <!-- HR VOICE -->
+
+                <div class="hr-voice-buttons">
+
+
+                    <button
+                        id="startHrSpeechBtn"
+                        class="voice-btn start"
+                        type="button"
+                        onclick="startHrSpeech()">
+
+                        🎤 Start Speaking
+
+                    </button>
+
+
+                    <button
+                        id="stopHrSpeechBtn"
+                        class="voice-btn stop"
+                        type="button"
+                        onclick="stopHrSpeech()"
+                        disabled>
+
+                        ⏹ Stop Speaking
+
+                    </button>
+
+
+                </div>
+
+
+                <div
+                    id="hrSpeechStatus"
+                    class="speech-status">
+
+                    You can type or use your microphone.
+
+                </div>
+
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <div class="navigation-buttons">
+
+
+                <button
+                    id="prevBtn"
+                    class="nav-btn"
+                    type="button"
+                    onclick="previousQuestion()">
+
+                    ← Previous
+
+                </button>
+
+
+                <button
+                    id="nextBtn"
+                    class="nav-btn primary"
+                    type="button"
+                    onclick="nextQuestion()">
+
+                    Next →
+
+                </button>
+
+
+                <button
+                    id="submitBtn"
+                    class="nav-btn submit"
+                    type="button"
+                    onclick="submitInterview()"
+                    style="display: none;">
+
+                    Submit Interview
+
+                </button>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             RESULT
+        =================================================== -->
+
+        <section
+            id="resultBox"
+            class="result-box"
+            style="display: none;">
+
+
+            <div class="result-icon">
+                ✓
+            </div>
+
+
+            <h2>
+                HR Interview Completed
+            </h2>
+
+
+            <p id="resultMessage">
+                Your result will appear here.
+            </p>
+
+
+            <button
+                class="dashboard-btn result-btn"
+                type="button"
+                onclick="goDashboard()">
+
+                Back to Dashboard
+
+            </button>
+
+
+        </section>
+
+
+    </main>
+
+
+    <script src="js/interview.js"></script>
+
+</body>
+
+</html>

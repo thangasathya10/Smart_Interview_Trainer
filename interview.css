@@ -1,0 +1,646 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #eef6ff;
+
+    color: #123;
+
+    min-height: 100vh;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    height: 90px;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 7%;
+
+    box-shadow:
+        0 2px 12px
+        rgba(0, 0, 0, 0.06);
+}
+
+
+.logo {
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #07549b;
+}
+
+
+.header-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    color: #52749a;
+
+    font-weight: bold;
+}
+
+
+.dashboard-btn {
+    border: none;
+
+    background: #0878e8;
+
+    color: white;
+
+    padding: 11px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+
+.dashboard-btn:hover {
+    background: #0564c4;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+.container {
+    width: 90%;
+
+    max-width: 950px;
+
+    margin: 40px auto;
+
+    padding-bottom: 50px;
+}
+
+
+.container h1 {
+    text-align: center;
+
+    color: #07549b;
+
+    font-size: 32px;
+
+    margin-bottom: 10px;
+}
+
+
+.subtitle {
+    text-align: center;
+
+    color: #52749a;
+
+    margin-bottom: 30px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   SELF INTRODUCTION
+========================= */
+
+.intro-card {
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 10px 35px
+        rgba(21, 89, 145, 0.12);
+
+    border: 1px solid #d4e7fb;
+}
+
+
+.section-title {
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #07549b;
+
+    margin-bottom: 12px;
+}
+
+
+.instruction {
+    color: #52749a;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   SPEECH STATUS
+========================= */
+
+.speech-status {
+    background: #f3f9ff;
+
+    border: 1px solid #d4e7fb;
+
+    padding: 12px 15px;
+
+    border-radius: 10px;
+
+    color: #07549b;
+
+    font-size: 14px;
+
+    margin-top: 15px;
+}
+
+
+/* =========================
+   INTRO TEXTAREA
+========================= */
+
+.intro-textarea {
+    width: 100%;
+
+    min-height: 180px;
+
+    resize: vertical;
+
+    border: 1px solid #c9deef;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    font-size: 15px;
+
+    font-family: Arial, sans-serif;
+
+    outline: none;
+
+    color: #173f66;
+}
+
+
+.intro-textarea:focus {
+    border-color: #0878e8;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(8, 120, 232, 0.1);
+}
+
+
+/* =========================
+   VOICE BUTTONS
+========================= */
+
+.voice-buttons,
+.hr-voice-buttons {
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 18px;
+
+    flex-wrap: wrap;
+}
+
+
+.voice-btn {
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+
+.voice-btn.start {
+    background: #0878e8;
+
+    color: white;
+}
+
+
+.voice-btn.start:hover {
+    background: #0564c4;
+}
+
+
+.voice-btn.stop {
+    background: #e8f2fc;
+
+    color: #07549b;
+}
+
+
+.voice-btn.stop:hover {
+    background: #d8ebfb;
+}
+
+
+.voice-btn:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   CONTINUE
+========================= */
+
+.intro-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    margin-top: 25px;
+}
+
+
+.continue-btn {
+    border: none;
+
+    background: #0878e8;
+
+    color: white;
+
+    padding: 13px 22px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+
+.continue-btn:hover {
+    background: #0564c4;
+}
+
+
+.continue-btn:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   INTERVIEW CARD
+========================= */
+
+.interview-card {
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 28px;
+
+    box-shadow:
+        0 10px 35px
+        rgba(21, 89, 145, 0.12);
+
+    border: 1px solid #d4e7fb;
+}
+
+
+/* =========================
+   QUESTION HEADER
+========================= */
+
+.question-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #d9e7f5;
+
+    color: #07549b;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   QUESTION
+========================= */
+
+.question-box {
+    margin-top: 28px;
+
+    padding: 28px;
+
+    background: #f6fbff;
+
+    border: 1px solid #d6e9fa;
+
+    border-radius: 15px;
+}
+
+
+.question-number {
+    color: #0878e8;
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+
+
+.question-box h2 {
+    color: #173f66;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   ANSWER
+========================= */
+
+.answer-section {
+    margin-top: 25px;
+}
+
+
+.answer-section label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #214d75;
+
+    font-weight: bold;
+}
+
+
+.answer-section textarea {
+    width: 100%;
+
+    min-height: 170px;
+
+    resize: vertical;
+
+    border: 1px solid #c9deef;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    font-size: 15px;
+
+    font-family: Arial, sans-serif;
+
+    outline: none;
+
+    color: #173f66;
+}
+
+
+.answer-section textarea:focus {
+    border-color: #0878e8;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(8, 120, 232, 0.1);
+}
+
+
+/* =========================
+   HR VOICE STATUS
+========================= */
+
+#hrSpeechStatus {
+    margin-top: 12px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navigation-buttons {
+    margin-top: 25px;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+
+.nav-btn {
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    background: #e8f2fc;
+
+    color: #07549b;
+}
+
+
+.nav-btn:hover {
+    background: #d8ebfb;
+}
+
+
+.nav-btn.primary {
+    background: #0878e8;
+
+    color: white;
+}
+
+
+.nav-btn.primary:hover {
+    background: #0564c4;
+}
+
+
+.nav-btn.submit {
+    background: #0878e8;
+
+    color: white;
+}
+
+
+.nav-btn.submit:hover {
+    background: #0564c4;
+}
+
+
+/* =========================
+   RESULT
+========================= */
+
+.result-box {
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    box-shadow:
+        0 10px 35px
+        rgba(21, 89, 145, 0.12);
+
+    border: 1px solid #d4e7fb;
+}
+
+
+.result-icon {
+    width: 65px;
+
+    height: 65px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    background: #0878e8;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 30px;
+}
+
+
+.result-box h2 {
+    color: #07549b;
+
+    margin-bottom: 15px;
+}
+
+
+.result-box p {
+    color: #52749a;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+.result-btn {
+    display: inline-block;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 0 20px;
+    }
+
+
+    .logo {
+        font-size: 18px;
+    }
+
+
+    .header-right span {
+        display: none;
+    }
+
+
+    .container {
+        width: 94%;
+    }
+
+
+    .container h1 {
+        font-size: 27px;
+    }
+
+
+    .question-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+
+    .navigation-buttons {
+        justify-content: center;
+    }
+
+
+    .intro-actions {
+        justify-content: center;
+    }
+
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Technical Interview Result</title>
+
+    <link rel="stylesheet" href="css/technical-result.css?v=10">
+</head>
+
+<body>
+
+    <!-- CONFETTI -->
+    <div class="confetti">
+
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+
+    </div>
+
+
+    <!-- BOTTOM WAVES -->
+
+    <div class="wave wave-left"></div>
+    <div class="wave wave-right"></div>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="result-page">
+
+        <div class="success-icon">
+            ★
+        </div>
+
+
+        <h1>
+            Interview Completed!
+        </h1>
+
+
+        <p class="subtitle">
+            Congratulations! You have successfully completed<br>
+            your Technical Interview.
+        </p>
+
+
+        <div class="score-circle">
+
+            <div class="score-inner">
+
+                <span id="scoreValue">
+                    0%
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <h2>
+            Your Technical Interview Score
+        </h2>
+
+
+        <p id="resultMessage" class="result-message">
+            Correct Answers: 0 out of 10
+        </p>
+
+
+        <div class="status-box">
+
+            <span class="status-dot"></span>
+
+            Technical Interview Completed
+
+        </div>
+
+
+        <button
+            type="button"
+            class="dashboard-btn"
+            onclick="goDashboard()">
+
+            Go to Dashboard
+            <span>→</span>
+
+        </button>
+
+    </main>
+
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            loadResult
+        );
+
+
+        function loadResult() {
+
+            const storedResult =
+                localStorage.getItem("technicalResult");
+
+
+            if (!storedResult) {
+
+                document.getElementById(
+                    "scoreValue"
+                ).textContent = "0%";
+
+                return;
+            }
+
+
+            try {
+
+                const result =
+                    JSON.parse(storedResult);
+
+
+                const score =
+                    Number(result.score || 0);
+
+
+                const correct =
+                    Number(
+                        result.correct_answers || 0
+                    );
+
+
+                const total =
+                    Number(
+                        result.total_questions || 10
+                    );
+
+
+                document.getElementById(
+                    "scoreValue"
+                ).textContent =
+                    score + "%";
+
+
+                document.getElementById(
+                    "resultMessage"
+                ).textContent =
+                    "Correct Answers: " +
+                    correct +
+                    " out of " +
+                    total;
+
+            }
+
+            catch (error) {
+
+                console.error(error);
+
+            }
+
+        }
+
+
+        function goDashboard() {
+
+            window.location.href =
+                "dashboard.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

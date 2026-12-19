@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Smart Interview Trainer</title>
+  <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+<nav class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="help.html">Help</a>
+</nav>
+<section class="split-auth-page">
+
+  <div class="split-left">
+    <img src="" alt="Smart Interview Trainer" class="split-banner-img">
+    <div class="divider"></div>
+  </div>
+
+  <div class="split-right">
+
+    <div class="auth-card auth-card-wide">
+
+      <h2 class="auth-title">Create Your Account</h2>
+
+      <p class="auth-subtitle">
+        Start your journey to a better career
+      </p>
+
+      <form id="registerForm"
+            action="../backend/register.php"
+            method="POST">
+
+        <!-- FULL NAME + EMAIL -->
+        <div class="form-row">
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+
+            <input type="text"
+                   id="name"
+                   name="name"
+                   placeholder="John Doe"
+                   required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="you@example.com"
+                   required>
+          </div>
+
+        </div>
+
+
+        <!-- PASSWORD + CONFIRM PASSWORD -->
+        <div class="form-row">
+
+          <div class="form-group">
+            <label for="password">Password</label>
+
+            <input type="password"
+                   id="password"
+                   name="password"
+                   placeholder="Create a password"
+                   required>
+          </div>
+
+          <div class="form-group">
+            <label for="confirm_password">
+              Confirm Password
+            </label>
+
+            <input type="password"
+                   id="confirm_password"
+                   name="confirm_password"
+                   placeholder="Re-enter password"
+                   required>
+          </div>
+
+        </div>
+
+
+        <!-- DEGREE + CGPA -->
+        <div class="form-row">
+
+          <div class="form-group">
+            <label for="degree">Degree</label>
+
+            <input type="text"
+                   id="degree"
+                   name="degree"
+                   placeholder="e.g. B.Tech CSE"
+                   required>
+          </div>
+
+          <div class="form-group">
+            <label for="cgpa">CGPA</label>
+
+            <input type="number"
+                   step="0.01"
+                   min="0"
+                   max="10"
+                   id="cgpa"
+                   name="cgpa"
+                   placeholder="e.g. 8.5"
+                   required>
+          </div>
+
+        </div>
+
+
+        <!-- ============================= -->
+        <!-- SKILLS -->
+        <!-- ============================= -->
+
+        <div class="form-group">
+
+          <label>Skills</label>
+
+          <div class="checkbox-grid">
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="C">
+              <span>C</span>
+            </label>
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="C++">
+              <span>C++</span>
+            </label>
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="Java">
+              <span>Java</span>
+            </label>
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="Python">
+              <span>Python</span>
+            </label>
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="PHP">
+              <span>PHP</span>
+            </label>
+
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="HTML/CSS">
+              <span>HTML/CSS</span>
+            </label>
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="SQL">
+              <span>SQL</span>
+            </label>
+
+            <label class="checkbox-item">
+              <input type="checkbox"
+                     name="skills[]"
+                     value="DBMS">
+              <span>DBMS</span>
+            </label>
+
+          </div>
+
+        </div>
+
+
+        <!-- ============================= -->
+        <!-- AREA OF INTEREST -->
+        <!-- ============================= -->
+
+        <div class="form-group">
+
+          <label for="area_of_interest">
+            Area of Interest
+          </label>
+
+          <select id="area_of_interest"
+                  name="area_of_interest"
+                  required>
+
+            <option value="">
+              -- Select your area of interest --
+            </option>
+
+            <option value="Web Development">
+              Web Development
+            </option>
+
+            <option value="Software Development">
+              Software Development
+            </option>
+
+            <option value="Data Science & AI">
+              Data Science & AI
+            </option>
+
+            <option value="Cyber Security">
+              Cyber Security
+            </option>
+
+            <option value="Cloud Computing">
+              Cloud Computing
+            </option>
+
+            <option value="Database Management">
+              Database Management
+            </option>
+          </select>
+
+        </div>
+
+
+        <!-- ============================= -->
+        <!-- PROJECTS -->
+        <!-- ============================= -->
+
+        <div class="form-group">
+
+          <label for="projects">Projects</label>
+
+          <textarea id="projects"
+                    name="projects"
+                    rows="3"
+                    placeholder="Briefly describe your key projects"></textarea>
+
+        </div>
+
+
+        <div id="registerError"
+             class="form-error"></div>
+
+
+        <button type="submit"
+                class="btn btn-primary btn-half">
+          Register
+        </button>
+
+      </form>
+
+
+      <p class="auth-switch">
+        Already have an account?
+        <a href="login.html">Login Here</a>
+      </p>
+
+      <a href="index.html"
+         class="black-link">
+        &larr; Back to Home
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

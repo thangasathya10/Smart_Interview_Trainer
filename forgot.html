@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forgot Password - Smart Interview Trainer</title>
+
+    <link rel="stylesheet" href="css/forgot.css">
+</head>
+
+<body>
+
+    <div class="forgot-container">
+
+        <div class="forgot-box">
+
+            <div class="icon">
+                🔐
+            </div>
+
+            <h1>Forgot Password?</h1>
+
+            <p class="subtitle">
+                Enter your registered email address to reset your password.
+            </p>
+
+            <form id="forgotPasswordForm">
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your registered email"
+                           required>
+
+                </div>
+
+                <button type="submit" id="continueBtn">
+                    Continue
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <a href="login.html" class="back-login">
+                ← Back to Login
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="js/forgot.js"></script>
+
+</body>
+
+</html>

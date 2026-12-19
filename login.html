@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Smart Interview Trainer</title>
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="help.html">Help</a>
+    </nav>
+
+
+    <section class="login-page">
+
+        <div class="login-card">
+
+            <!-- User Icon -->
+            <div class="user-icon">
+                <div class="user-head"></div>
+                <div class="user-body"></div>
+            </div>
+
+
+            <!-- Heading -->
+            <h2 class="auth-title">
+                Welcome <span>Back</span>
+            </h2>
+
+            <p class="auth-subtitle">
+                Login to continue your interview preparation
+            </p>
+
+            <div class="title-line"></div>
+
+
+            <!-- Login Form -->
+            <form id="loginForm"
+                  action="../backend/login.php"
+                  method="POST">
+
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">Email</label>
+
+                    <div class="input-box">
+
+                        <span class="input-icon">✉</span>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <div class="input-box">
+
+                        <span class="input-icon">♙</span>
+
+                        <input type="password"
+                               id="password"
+                               name="password"
+                               placeholder="Enter your password"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Remember / Forgot -->
+                <div class="login-options">
+
+                    <label class="remember">
+
+                        <input type="checkbox"
+                               name="remember">
+
+                        <span>Remember me</span>
+
+                    </label>
+
+
+                    <!-- Forgot Password -->
+                    <a href="forgot.html" class="forgot">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+
+                <!-- Error -->
+                <div id="loginError" class="form-error"></div>
+
+
+                <!-- Login Button -->
+                <button type="submit" class="login-btn">
+
+                    <span class="login-symbol">↪</span>
+
+                    Login
+
+                </button>
+
+            </form>
+
+
+            <!-- Register -->
+            <p class="auth-switch">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Register here
+                </a>
+
+            </p>
+
+
+            <!-- OR -->
+            <div class="or-divider">
+
+                <span></span>
+
+                <p>or</p>
+
+                <span></span>
+
+            </div>
+
+
+            <!-- Back -->
+            <a href="index.html" class="back-home">
+                ← &nbsp; Back to Home
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
